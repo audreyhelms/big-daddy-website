@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - BDG</title>
+    <meta name="description" content="Explore custom apparel, hats, accessories, and merchandise available from Big Daddy Graphics.">
+    <link rel="stylesheet" href="style/main.css">
+    <script src="script.js" defer></script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon_io/favicon-16x16.png">
+    <link rel="shortcut icon" href="images/favicon_io/favicon.ico">
+</head>
+
+<body>
+     <!-- Navigation Bar -->
+<header class="navbar">
+
+    <!-- Logo -->
+    <a href="index.html" class="nav-logo">
+        <img src="images/logo.png"
+             width="20"
+             alt="Big Daddy Graphics logo">
+    </a>
+
+    <!-- Hamburger Menu -->
+    <button id="menuButton"
+            class="menu-button"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Navigation Links -->
+    <nav id="primaryNav" class="primary-nav"
+         aria-label="navigation">
+
+        <ul class="nav-links">
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="products.html" class="active" aria-current="page">Products</a></li>
+            <li><a href="omg.html">OMG</a></li>
+            <li><a href="custom-orders.html">Custom Orders</a></li>
+        </ul>
+
+    </nav>
+    </header>
+    
+<!-- Hero Section -->
+    <main class="products-page">
+    <section id="home" class="hero">
+        <img src="images/fmst.jpg" alt="Girls from the Fort Meigs YMCA Stingrays posing for a photo in their custom T-shirts.">
+        <div class="hero-text">
+            <h1>Big Daddy Graphics</h1>
+            <h2>Explore our selection of customizable apparel, hats, and accessories.</h2>
+        </div>
+    </section>
+
+<!-- Products Carousel -->
+        <section class="product-carousel" id="tops-carousel">
+        <h2>Tops</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" type="button" aria-label="Previous tops" onclick="moveSlide('tops-carousel', -1)">&#10094;</button>
+
+                <div class="carousel-window">
+    <div class="carousel-track">
+                    <img src="images/apparel/baseball-pullover.jpg" alt="Perrysburg baseball pullover hoodie">
+                    <img src="images/apparel/baseball-shirt.jpg" alt="Perrysburg baseball shirt">
+                    <img src="images/apparel/burg.jpg" alt="The Burg T-shirt">
+                    <img src="images/apparel/cardigan.jpg" alt="Perrysburg cardigan">
+                    <img src="images/apparel/hoodie4.jpg" alt="Perrysburg hoodie">
+                    <img src="images/apparel/tanks.jpg" alt="Perrysburg baseball tank top">
+                    <img src="images/apparel/sweater.jpg" alt="Perrysburg sweater">
+                    </div>
+</div>
+
+                <button class="carousel-btn next" type="button" aria-label="Next tops" onclick="moveSlide('tops-carousel', 1)">&#10095;</button>
+            </div>
+    </section>
+    
+    <section class="product-carousel" id="hats-carousel">
+    <h2>Hats &amp; Caps</h2>
+
+    <div class="carousel-container">
+        <button class="carousel-btn prev" type="button" aria-label="Previous hats" onclick="moveSlide('hats-carousel', -1)">&#10094;</button>
+
+        <div class="carousel-window">
+            <div class="carousel-track">
+                <img src="images/accessories/hat.jpg" alt="Gray Perrysburg cap">
+                <img src="images/accessories/hat2.jpg" alt="White Perrysburg cap">
+                <img src="images/accessories/hat3.jpg" alt="White Perrysburg cap with yellowjacket logo">
+                <img src="images/accessories/hat4.jpg" alt="Gold Perrysburg cap">
+                <img src="images/accessories/hat5.jpg" alt="Black Perrysburg caps">
+                <img src="images/accessories/caps.jpg" alt="Perrysburg winter hats">
+                <img src="images/accessories/knit-hats.jpg" alt="Knit Perrysburg hats">
+            </div>
+        </div>
+
+        <button class="carousel-btn next" type="button" aria-label="Next hats" onclick="moveSlide('hats-carousel', 1)">&#10095;</button>
+    </div>
+</section>
+    
+    <section class="product-carousel" id="accessories-carousel">
+    <h2>Accessories</h2>
+
+    <div class="carousel-container">
+        <button class="carousel-btn prev" type="button" aria-label="Previous accessories" onclick="moveSlide('accessories-carousel', -1)">&#10094;</button>
+
+        <div class="carousel-window">
+            <div class="carousel-track">
+                <img src="images/accessories/decals2.jpg" alt="Perrysburg decals hanging on a shelf">
+                <img src="images/accessories/dog-tags.jpg" alt="Perrysburg Yellow Jacket dog tags">
+                <img src="images/accessories/cowbells.jpg" alt="Perrysburg cowbells">
+                <img src="images/accessories/jewelry-hair-accessories.png" alt="Perrysburg assorted jewelry">
+                <img src="images/accessories/tote.jpg" alt="Perrysburg tote bag">
+                <img src="images/accessories/tumbler.jpg" alt="Perrysburg tumblers">
+                <img src="images/accessories/stadium-seat-blanket.jpg" alt="Perrysburg stadium seat blanket">
+            </div>
+        </div>
+
+        <button class="carousel-btn next" type="button" aria-label="Next accessories" onclick="moveSlide('accessories-carousel', 1)">&#10095;</button>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+        <section class="testimonials">
+
+            <h2>What Our Customers Say</h2>
+            <p class="testimonial-intro">Quality products. Exceptional service.</p>
+
+            <div class="testimonial-container">
+
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+
+                    <div class="stars"
+                         aria-label="5 out of 5 stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+
+                    <h3>Reliable and personable</h3>
+
+                    <p>
+                        A great local business with personal
+                        service and a level of quality you
+                        won't find elsewhere.
+                    </p>
+
+                    <div class="reviewer">
+                        <p>- Chad</p>
+                        <p>
+                            <time datetime="2025">2025</time>
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+
+                    <div class="stars"
+                         aria-label="5 out of 5 stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+
+                    <h3>My go to!</h3>
+
+                    <p>
+                        I've come to this shop multiple times
+                        throughout the years, and they have
+                        done absolutely amazing work.
+                    </p>
+
+                    <div class="reviewer">
+                        <p>- Heather</p>
+                        <p>
+                            <time datetime="2025">2025</time>
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+
+                    <div class="stars"
+                         aria-label="5 out of 5 stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+
+                    <h3>Amazing customer service!</h3>
+
+                    <p>
+                        I thought I ordered a shirt that my
+                        daughter needed for school and turns
+                        out I didn't and they were able to
+                        make me one very last minute.
+                        Very appreciative mom thank you.
+                    </p>
+
+                    <div class="reviewer">
+                        <p>- Nikki</p>
+                        <p>
+                            <time datetime="2024">2024</time>
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+            
+        </section>
+    </main>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+<!-- Footer Navigation -->
+        <div class="footer-column">
+
+            <h2>Quick Links</h2>
+
+            <ul>
+                <li>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </li>
+                <li>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </li>
+            </ul>
+
+        </div>
+
+<!-- Social Media and Certifications -->
+        <div class="footer-column">
+
+            <h2>Connect With Us</h2>
+
+            <ul class="social-links">
+                <li>
+                    <a href="https://www.instagram.com/bigdaddygraphics419/"
+                       target="_blank"
+                       aria-label="Visit Big Daddy Graphics on Instagram">
+                        <img src="images/insta.png"
+                             alt="Instagram"
+                             width="30">
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.facebook.com/bigdaddygraphics419"
+                       target="_blank"
+                       aria-label="Visit Big Daddy Graphics on Facebook">
+                        <img src="images/fb.png"
+                             alt="Facebook"
+                             width="30">
+                    </a>
+                </li>
+            </ul>
+
+            <div class="certification-logos">
+                <a href="https://www.bbb.org/us/oh/perrysburg/profile/screen-printing/big-daddy-graphics-llc-0422-90073127"
+                   target="_blank">
+                <img src="images/bbb.png"
+                     alt="Better Business Bureau logo"
+                     width="140">
+                    </a>
+
+                <a href="https://asicentral.com"
+                   target="_blank">
+                <img src="images/asi.png"
+                     alt="Advertising Specialty Institute logo"
+                     width="140">
+                    </a>
+            </div>
+
+        </div>
+
+<!-- Mailing List -->
+        <div class="footer-column">
+
+            <h2>Join Our Mailing List</h2>
+
+            <p>Sign up and get 10% off!</p>
+
+            <form action="https://api.web3forms.com/submit" method="post" class="email-form">
+            <input
+  type="hidden"
+  name="access_key"
+  value="2a901a6a-4138-4ead-90ea-184d5fc7b265"
+>
+
+                <input type="hidden"
+                       name="subject"
+                       value="New Mailing List Signup">
+
+                <label for="mailing-email">Email address:</label>
+
+                <input type="email"
+                       id="mailing-email"
+                       name="email"
+                       placeholder="Enter your email"
+                       autocomplete="email"
+                       required>
+
+                <button type="submit" class="submit-button">Subscribe</button>
+
+            </form>
+
+        </div>
+    </div>    
+
+<!-- Copyright and Disclaimer -->
+    <div class="footer-bottom">
+
+        <p>&copy; 2026 Big Daddy Graphics. All Rights Reserved.</p>
+
+        <p>This website is a student project created for educational purposes. It is not the official website of Big Daddy Graphics. Please do not submit real orders, quote requests, or personal information.</p>
+
+    </div>
+</footer>
+
+<!-- Carousel Javascript -->
+<script>
+const carouselPositions = {};
+
+function moveSlide(carouselId, direction) {
+
+    const carousel = document.querySelector("#" + carouselId);
+    const track = carousel.querySelector(".carousel-track");
+    const images = track.querySelectorAll("img");
+
+    const visibleImages = window.innerWidth <= 600 ? 1 : 4;
+    const maxSlide = Math.max(0, images.length - visibleImages);
+
+    if (carouselPositions[carouselId] === undefined) {
+        carouselPositions[carouselId] = 0;
+    }
+
+    carouselPositions[carouselId] += direction;
+
+    if (carouselPositions[carouselId] < 0) {
+        carouselPositions[carouselId] = maxSlide;
+    }
+
+    if (carouselPositions[carouselId] > maxSlide) {
+        carouselPositions[carouselId] = 0;
+    }
+
+    const imageWidth = images[0].getBoundingClientRect().width;
+    const gap = 20;
+
+    track.style.transform =
+        `translateX(-${carouselPositions[carouselId] * (imageWidth + gap)}px)`;
+}
+</script>    
+    
+</body> 
+</html>

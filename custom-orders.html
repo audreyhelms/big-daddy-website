@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Orders - BDG</title>
+    <meta name="description" content="Request a custom apparel or merchandise order from Big Daddy Graphics.">
+    <link rel="stylesheet" href="style/main.css">
+    <script src="script.js" defer></script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon_io/favicon-16x16.png">
+    <link rel="shortcut icon" href="images/favicon_io/favicon.ico">
+</head>
+    <body>
+         <!-- Navigation Bar -->
+<header class="navbar">
+
+    <!-- Logo -->
+    <a href="index.html" class="nav-logo">
+        <img src="images/logo.png"
+             width="20"
+             alt="Big Daddy Graphics logo">
+    </a>
+
+    <!-- Hamburger Menu -->
+    <button id="menuButton"
+            class="menu-button"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Navigation Links -->
+    <nav id="primaryNav" class="primary-nav"
+         aria-label="navigation">
+
+        <ul class="nav-links">
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="omg.html">OMG</a></li>
+            <li><a href="custom-orders.html" class="active" aria-current="page">Custom Orders</a></li>
+        </ul>
+
+    </nav>
+    </header>
+        <main class="custom-orders">
+    <h1>Custom Orders</h1>
+
+    <p class="page-intro">Don't see what you're looking for? Fill out the form below to request a custom order. We'll get back to you within 1–2 days.</p>
+        <div class="form-container">
+            <h2>Custom Order Form</h2>
+            
+        <form action="https://api.web3forms.com/submit" method="post" class="custom-form">
+            <input
+  type="hidden"
+  name="access_key"
+  value="6e553364-9bfa-4598-8494-3417a894b778"
+>
+            <div class="form-group">
+                <label for="first-name">First Name<span class="required-star">*</span></label>
+                <input type="text" id="first-name" name="first-name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="last-name">Last Name<span class="required-star">*</span></label>
+                <input type="text" id="last-name" name="last-name" required>
+            </div>
+            
+                                                    
+            <div class="form-group">
+                <label for="email">Email<span class="required-star">*</span></label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone<span class="required-star">*</span></label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            
+            <div class="form-group full-width">
+                <label for="comments">Describe your project<span class="required-star">*</span></label>
+                <textarea id="comments" name="comments" rows="3" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="garmenttype">Garment or Merchandise Type</label>
+                <input type="text" id="garmenttype" name="garmenttype">
+            </div>
+            
+            <div class="form-group">
+                <label for="garmentquantity">Quantity<span class="required-star">*</span></label>
+                <input type="number" id="garmentquantity" name="garmentquantity" min="1" step="1" required>
+            </div>
+            
+            <div class="form-group">
+    <label for="brand">Desired Brand</label>
+    <select id="brand" name="brand" onchange="toggleOtherBrand()">
+        <option value="" selected>Select a brand</option>
+        <option value="Adidas">Adidas</option>
+        <option value="Gildan">Gildan</option>
+        <option value="Port &amp; Company">Port &amp; Company</option>
+        <option value="Nike">Nike</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <input type="text" id="other-brand" name="other-brand"
+           aria-label="Specify your desired brand"
+           placeholder="Please specify your desired brand"
+           style="display: none;" disabled>
+</div>
+                    
+             <div class="form-group">
+                 <label for="duedate">Desired Due Date<span class="required-star">*</span></label>
+                 <input type="date" id="duedate" name="duedate" required>
+            </div>
+            
+            <div class="form-group">
+    <label for="budget">Do you have a budget?<span class="required-star">*</span></label>
+    <select id="budget" name="budget" required>
+        <option value="" disabled selected>Select an option</option>
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+    </select>
+</div>
+            
+            <div class="form-group">
+                <label for="budgetnum">What is your budget?</label>
+                <input type="number" id="budgetnum" name="budgetnum" min="1" step="1">
+            </div>                                      
+        
+            
+            
+            <div class="form-group full-width">
+    <fieldset>
+        <legend>
+            Do you have a prepared print-ready vector artwork file that meets the
+            <a href="art-guidelines.html" class="form-link">art guidelines</a>?<span class="required-star">*</span>
+        </legend>
+
+        <div class="radio-options">
+            <label>
+                <input type="radio" name="artwork"
+                value="Yes, I have a print-ready vector artwork file that meets the art guidelines." required>
+                Yes, I have a print-ready vector artwork file that meets the art guidelines.
+            </label>
+
+            <label>
+                <input type="radio" name="artwork"
+                value="No, I will need an artwork file designed for me.">
+                No, I will need an artwork file designed for me.
+            </label>
+        </div>
+    </fieldset>
+</div>
+              
+            <input
+  type="checkbox"
+  name="botcheck"
+  tabindex="-1"
+  auto-complete="off"
+  style="display:none"
+>
+            <p class="note full-width"><span class="required-star">*</span> Required Fields</p>
+            <div class="button-container">
+                <button type="submit" class="submit-button">Submit my Request</button>
+            </div>
+            </form>
+        </div>
+        </main>
+        <footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Footer Navigation -->
+        <div class="footer-column">
+
+            <h2>Quick Links</h2>
+
+            <ul>
+                <li>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </li>
+                <li>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </li>
+            </ul>
+
+        </div>
+
+        <!-- Social Media and Certifications -->
+        <div class="footer-column">
+
+            <h2>Connect With Us</h2>
+
+            <ul class="social-links">
+                <li>
+                    <a href="https://www.instagram.com/bigdaddygraphics419/"
+                       target="_blank"
+                       aria-label="Visit Big Daddy Graphics on Instagram">
+                        <img src="images/insta.png"
+                             alt="Instagram"
+                             width="30">
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.facebook.com/bigdaddygraphics419"
+                       target="_blank"
+                       aria-label="Visit Big Daddy Graphics on Facebook">
+                        <img src="images/fb.png"
+                             alt="Facebook"
+                             width="30">
+                    </a>
+                </li>
+            </ul>
+
+            <div class="certification-logos">
+                <a href="https://www.bbb.org/us/oh/perrysburg/profile/screen-printing/big-daddy-graphics-llc-0422-90073127"
+                   target="_blank">
+                <img src="images/bbb.png"
+                     alt="Better Business Bureau logo"
+                     width="140">
+                    </a>
+
+                <a href="https://asicentral.com"
+                   target="_blank">
+                <img src="images/asi.png"
+                     alt="Advertising Specialty Institute logo"
+                     width="140">
+                    </a>
+            </div>
+
+        </div>
+
+        <!-- Mailing List -->
+        <div class="footer-column">
+
+            <h2>Join Our Mailing List</h2>
+
+            <p>Sign up and get 10% off!</p>
+
+            <form action="https://api.web3forms.com/submit" method="post" class="email-form">
+            <input
+  type="hidden"
+  name="access_key"
+  value="2a901a6a-4138-4ead-90ea-184d5fc7b265"
+>
+
+                <input type="hidden"
+                       name="subject"
+                       value="New Mailing List Signup">
+
+                <label for="mailing-email">Email address:</label>
+
+                <input type="email"
+                       id="mailing-email"
+                       name="email"
+                       placeholder="Enter your email"
+                       autocomplete="email"
+                       required>
+
+                <button type="submit" class="submit-button">Subscribe</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Copyright and Disclaimer -->
+    <div class="footer-bottom">
+
+        <p>&copy; 2026 Big Daddy Graphics. All Rights Reserved.</p>
+
+        <p>This website is a student project created for educational purposes. It is not the official website of Big Daddy Graphics. Please do not submit real orders, quote requests, or personal information.</p>
+
+    </div>
+
+</footer>
+    </body>
+</html>
